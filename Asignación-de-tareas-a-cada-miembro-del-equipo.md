@@ -28,7 +28,11 @@
 
 ## El usuario quiere almacenar la informacion de sus imagenes en una base de datos no sql, para poder accesarla
 
---> Daniel Garcia/David Azofeifa/Daniel Sing
+--> Daniel Garcíaa/David Azofeifa/Daniel Sing
+
+## El usuario desea que la metadata almacenada esté comprimida, para reducir la cantidad de espacio que consume en disco.
+
+--> Daniel García/Daniel Camacho
 
 ## El usuario quiere que exista un control de versiones, para recuperar información pasada
 
