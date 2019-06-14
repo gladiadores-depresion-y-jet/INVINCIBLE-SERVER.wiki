@@ -16,6 +16,8 @@
 
 ## El usuario quiere almacenar la informacion de sus imagenes en una base de datos no sql, para poder accesarla
 
+## El usuario desea que la metadata almacenada esté comprimida, para reducir la cantidad de espacio que consume en disco.
+
 ## El usuario quiere que exista un control de versiones, para recuperar información pasada
 
 # Historias de ServerLibrary
