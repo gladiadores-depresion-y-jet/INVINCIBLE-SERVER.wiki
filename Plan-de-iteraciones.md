@@ -1,6 +1,6 @@
 # Primera iteración
 
-Equivalente al Minimal System Span.
+### Equivalente al Minimal System Span.
 
 # Segunda iteración
 
