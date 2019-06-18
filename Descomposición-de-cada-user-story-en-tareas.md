@@ -43,20 +43,43 @@
 
 ## El usuario quiere almacenar la informacion de sus imagenes en una base de datos no sql, para poder accesarla
 
---
+- Crear sistema de listas enlazadas anidadas.
+- Crear representación de imagenes según los atributos a guardar.
+- Crear sistema de archivos para guardar metadata en disco.
+- Crear habilidad de parsear json obtenido del servidor para convertirlo en objeto imagen.
 
 ## El usuario desea que la metadata almacenada esté comprimida, para reducir la cantidad de espacio que consume en disco.
 
+- Implementar huffman enconding.
+- Cada vez que se desea insertar metadata, aplicar huffman encoding y guardar en disco resultado.
+
 ## El usuario quiere que exista un control de versiones, para recuperar información pasada
+
+- Crear copias de carpeta raíz cada vez que se hace un commit.
+- Crear habilidad de escoger commit deseado para devolverse a el.
 
 # Historias de ServerLibrary
 
 ## El usuario quiere comunicarse con un servidor para accesar, agregar y modificar información almacenada
 
+- Implementar REST API que reciba pedidos de My IDE.
+- Implementar REST API en MetadataDB y RAID5 para que también reciban pedidos y respondan a ellos.
+- Crear cliente que en comando envie información.
+- Generar rutina que permite un flujo de información, funcional, consistente y correcto.
+
 # Historias de MyIDE
 
 ## El usuario quiere accesar, agregar y modificar imagenes y su metadata por medio de una interfaz
 
+- Crear ventana donde se despliega un arbol que indica las galerias existentes y su fotografias.
+- Crear ventana donde se puede ingresar script en sintaxis sql para hacer pedidos de INSERT, SELECT, UPDATE y DELETE.
+
 ## El usuario quiere agregar imagenes y galerias para ser almacenadas
 
-## El usuario quiere obtener las imagenes almacenadas junto con su metadata para poder visualizarlas
+- Crear ventana que permita crear una nueva galería segun un nombre indicado.
+- Enviar pedido al servidor de creación de galería y verificar creación.
+
+## El usuario quiere obtener las imagenes almacenadas junto con su metadata para poder visualizarlas.
+
+- Hacer rutina que constantemente pida la versión más actualizada de los datos.
+- Hacer pedido al servidor, obtener imagenes existentes y mostrarlas correctamente.
