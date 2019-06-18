@@ -1,1 +1,0 @@
-MyInvinsible es una aplicación que utiliza la arquitectura cliente servidor capaz de crear galerias de imagenes , para que los usuarios puedan conservar sus mejores momentos.
